@@ -1,0 +1,12 @@
+{"meta":{"exporter":{"name":"example","version":"1.0.0"},"lean":{"version":"4.36.0","githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"},"format":{"version":"3.1.0"}}}
+{"in":1,"str":{"pre":0,"str":"u"}}
+{"in":2,"str":{"pre":0,"str":"v"}}
+{"in":3,"str":{"pre":0,"str":"universe"}}
+{"il":1,"param":1}
+{"il":2,"param":2}
+{"il":3,"imax":[1,2]}
+{"il":4,"max":[2,3]}
+{"il":5,"succ":3}
+{"ie":0,"sort":3}
+{"ie":1,"sort":5}
+{"def":{"name":3,"levelParams":[1,2],"type":1,"value":0,"hints":{"regular":1},"safety":"safe","all":[3]}}
